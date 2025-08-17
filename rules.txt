@@ -1,0 +1,6 @@
+@@||ftraceindustry.fda.gov.tw^$important,document
+@@||www.sinotrade.com.tw^$important,document
+@@||www.office.com^$important,document
+@@||stats-finder.tw^$important,document
+daybuy.tw#%#//scriptlet('prevent-setTimeout', 'window.location.assign', '400')
+youtube.com##.ytp-ce-element
